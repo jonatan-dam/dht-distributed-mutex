@@ -1,0 +1,9 @@
+# Build output
+target/
+bin/
+*.class
+
+# OS / IDE
+.DS_Store
+.idea/
+*.iml
